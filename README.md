@@ -1,8 +1,12 @@
 # Bluesky Claude Skill
 
-Manual-only Claude Code Skill for Bluesky using the official AT Protocol TypeScript SDK (`@atproto/api`).
+AI-managed Claude Code Skill for Bluesky using the official AT Protocol TypeScript SDK (`@atproto/api`).
 
 This project provides a local Node.js CLI that Claude can call, with guardrails to reduce accidental writes and improve reliability.
+
+## Goal
+
+Enable full Bluesky account access through Claude/skills, so AI can read, post, reply, and manage content end to end.
 
 ## What This Is
 
@@ -14,7 +18,7 @@ This project provides a local Node.js CLI that Claude can call, with guardrails 
 
 ## Core Goals
 
-- Manual invocation only (`disable-model-invocation: true`)
+- Full AI-managed invocation (`disable-model-invocation: false`)
 - Keep secrets out of git (`.env` is ignored)
 - Support app-password login now, OAuth-ready documentation for future
 - Add practical operational safety:
@@ -28,7 +32,7 @@ This project provides a local Node.js CLI that Claude can call, with guardrails 
 ```txt
 .
 ├── SKILL.md
-├── README.ms
+├── README.md
 ├── __tests__/
 │   ├── env.test.ts
 │   ├── parseAtUri.test.ts
@@ -53,12 +57,12 @@ This project provides a local Node.js CLI that Claude can call, with guardrails 
 
 ## Skill Metadata
 
-`SKILL.md` is configured as manual-only:
+`SKILL.md` is configured for AI-managed invocation:
 
-- `disable-model-invocation: true`
+- `disable-model-invocation: false`
 - `allowed-tools: Bash(node *), Read`
 
-This avoids automatic posting side effects.
+This enables autonomous skill usage while preserving CLI-level safety guardrails.
 
 ## Requirements
 
