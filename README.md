@@ -210,4 +210,6 @@ npm run build
 
 ## License
 
-Private project by default. Add a license file if you intend to open-source this repository.
+This project is published under the MIT License.
+
+See `/Users/daniel/Documents/Development/bluesky-skill/LICENSE`.

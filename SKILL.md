@@ -2,7 +2,7 @@
 name: bluesky-agent
 description: Post/read/manage content on Bluesky via a local Node.js CLI (manual invocation only).
 argument-hint: "[action] [...args]"
-disable-model-invocation: true
+disable-model-invocation: false
 allowed-tools: Bash(node *), Read
 ---
 
